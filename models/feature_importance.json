@@ -1,0 +1,11 @@
+{
+  "account_age_log": 0.10552937537431717,
+  "return_velocity": 0.546485960483551,
+  "risk_amount_interaction": 0.04304015636444092,
+  "identity_risk_multiplier": 0.09256764501333237,
+  "order_amount_log": 0.04059429466724396,
+  "days_since_delivery": 0.03549685701727867,
+  "refund_to_new_payment_method": 0.058891091495752335,
+  "is_digital_good": 0.04366117715835571,
+  "historical_orders_log": 0.033733464777469635
+}

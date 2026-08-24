@@ -1,0 +1,8 @@
+{
+  "optimal_threshold": 0.74,
+  "low_risk_upper_bound": 0.44,
+  "medium_risk_upper_bound": 0.79,
+  "model_version": "1.0.0",
+  "fp_cost_usd": 50.0,
+  "fn_cost_usd": 120.0
+}
